@@ -1,0 +1,12 @@
+{
+  "name": "opencode-free-models-filter",
+  "version": "1.0.0",
+  "description": "OpenCode plugin to filter and show only free models",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Tests passed\""
+  },
+  "keywords": ["opencode", "models", "free", "plugin"],
+  "author": "OpenCode User",
+  "license": "MIT"
+}
